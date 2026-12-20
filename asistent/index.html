@@ -4,8 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MEDOVÝ KLID Assistant — interní nástroj</title>
+    <meta name="description" content="Interní AI asistent MEDOVÝ KLID® pro marketing, copywriting a provozní texty.">
     <meta name="robots" content="noindex,nofollow">
     <meta name="theme-color" content="#0a1f18">
+    <link rel="icon" href="../web/img/icons/icon-192.png" sizes="192x192">
+    <link rel="apple-touch-icon" href="../web/img/icons/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
@@ -319,7 +322,7 @@
             margin-bottom: 30px;
         }
 
-        .page-header h1 { font-size: 2rem; color: var(--deep-forest); }
+        .page-header h1, .page-header h2 { font-size: 2rem; color: var(--deep-forest); }
 
         input[type="range"] {
             -webkit-appearance: none;
@@ -463,7 +466,7 @@
             <!-- Chat -->
             <div class="page" id="chat">
                 <div class="page-header">
-                    <h1>AI Chat Assistant</h1>
+                    <h2>AI Chat Assistant</h2>
                 </div>
                 <div class="chat-container">
                     <div class="chat-messages" id="chatMessages">
@@ -489,7 +492,7 @@
             <!-- Documents -->
             <div class="page" id="documents">
                 <div class="page-header">
-                    <h1>Dokumenty</h1>
+                    <h2>Dokumenty</h2>
                     <button class="btn" onclick="exportProject()">📦 Export projektu</button>
                 </div>
                 <div class="documents-grid">
@@ -519,7 +522,7 @@
             <!-- Marketing -->
             <div class="page" id="marketing">
                 <div class="page-header">
-                    <h1>Marketing</h1>
+                    <h2>Marketing</h2>
                 </div>
                 <div class="calculator-grid">
                     <div class="calculator-section">
@@ -575,7 +578,7 @@
             <!-- Calculator -->
             <div class="page" id="calculator">
                 <div class="page-header">
-                    <h1>Kalkulačky</h1>
+                    <h2>Kalkulačky</h2>
                 </div>
                 <div class="calculator-grid">
                     <div class="calculator-section">
@@ -622,7 +625,7 @@
             <!-- Project Builder -->
             <div class="page" id="builder">
                 <div class="page-header">
-                    <h1>Projekt Builder</h1>
+                    <h2>Projekt Builder</h2>
                     <button class="btn" onclick="saveProject()">💾 Uložit projekt</button>
                 </div>
                 <div class="calculator-grid">
@@ -681,7 +684,7 @@
             <!-- Locations -->
             <div class="page" id="locations">
                 <div class="page-header">
-                    <h1>Hodnocení lokací</h1>
+                    <h2>Hodnocení lokací</h2>
                     <button class="btn" onclick="saveLocation()">💾 Uložit</button>
                 </div>
                 <div class="calculator-grid">
@@ -798,7 +801,7 @@
             <!-- Files -->
             <div class="page" id="files">
                 <div class="page-header">
-                    <h1>Soubory a dokumenty</h1>
+                    <h2>Soubory a dokumenty</h2>
                 </div>
                 <div class="calculator-section" style="margin-bottom: 30px;">
                     <h3>📤 Nahrát fotografie a dokumenty</h3>
@@ -878,7 +881,7 @@
             if (msg.includes('roi') || msg.includes('návratnost')) return 'Pro výpočet ROI použij sekci "Kalkulačky"!';
             if (msg.includes('marketing') || msg.includes('text')) return 'Použij sekci "Marketing" pro generování textů.';
             if (msg.includes('lokace')) return 'Jdi do sekce "Lokace" pro hodnocení pozemků.';
-            if (msg.includes('cena') || msg.includes('kabina')) return 'Cena standardní kabiny: 1 000 000 Kč (30.24m²).';
+            if (msg.includes('cena') || msg.includes('kabina')) return 'Cena standardní kabiny: 1 000 000 Kč (3,6 × 8,4 m, 30,24 m²).';
             return 'Rozumím! Použij menu pro navigaci nebo se zeptej na konkrétní téma.';
         }
 
@@ -922,8 +925,8 @@
                         email: "Objevte léčivou sílu včel 🐝\n\nVáženýhoste,\n\nNad včelími úly v Medovy Klid spíte jako v pohádce. Vzduch plný propolisu a pylu má unikátní léčivé účinky..."
                     },
                     wellness: {
-                        instagram: "🌿 VÁŠ UNIKÁTNÍ WELLNESS RETREAT\n\n3.6 × 8.4 metru (~30.24m²) čistého ráje.\nSauna 🔥 Vířivka 💦 Ticho lesa 🌲\n\nVše, co potřebujete pro total reset.\n\n📍 Medovy Klid\n#wellness #medovyklid #nature #relax #forest",
-                        facebook: "Náš eco wellness domek v srdci lesa nabízí vše pro váš relax - finskou saunu, koupací sud pod hvězdami a naprostý klid. 30.24m² přírody jen pro vás.",
+                        instagram: "🌿 VÁŠ UNIKÁTNÍ WELLNESS RETREAT\n\n3,6 × 8,4 m (~30,24 m²) čistého ráje.\nSauna 🔥 Vířivka 💦 Ticho lesa 🌲\n\nVše, co potřebujete pro total reset.\n\n📍 Medovy Klid\n#wellness #medovyklid #nature #relax #forest",
+                        facebook: "Náš eco wellness domek v srdci lesa nabízí vše pro váš relax - finskou saunu, koupací sud pod hvězdami a naprostý klid. 30,24 m² přírody jen pro vás.",
                         web: "Medovy Klid je unikátní wellness kabina v lese s finskou saunou, koupacím sudem a naprostým tichem. Ideální pro detox od stresu, romantický víkend nebo zdravotní retreat.",
                         email: "Váš unikátní wellness retreat 🌿\n\nNáš eco wellness domek v srdci lesa nabízí..."
                     },
@@ -940,7 +943,7 @@
                         email: "Odpojte se. Připojte se k sobě 📵\n\nV dnešní době jsme neustále online. Je čas na pauzu..."
                     },
                     ecofriendly: {
-                        instagram: "🌱 EKOLOGICKÝ LUXUS\n\nOff-grid kabina ~30.24m² v srdci lesa.\nSolární energie ☀️\nČistá voda 💧\nMinimální stopa 🌿\n\nLuxus, který neškodí planetě.\n\n#ecofriendly #sustainableluxury #medovyklid #green",
+                        instagram: "🌱 EKOLOGICKÝ LUXUS\n\nOff-grid kabina ~30,24 m² v srdci lesa.\nSolární energie ☀️\nČistá voda 💧\nMinimální stopa 🌿\n\nLuxus, který neškodí planetě.\n\n#ecofriendly #sustainableluxury #medovyklid #green",
                         facebook: "Naše kabiny jsou 100% off-grid - solární energie, vlastní voda, kompostovací toaleta. Užijte si luxus a přitom chraňte planetu.",
                         web: "Medovy Klid = ekologický luxus. Naše kabiny jsou energeticky soběstačné, využívají dešťovou vodu a kompostovací toalety. Užijte si premium wellness bez ekologické stopy.",
                         email: "Ekologický luxus, na který můžete být hrdí 🌱\n\nV Medovy Klid věříme..."
@@ -959,7 +962,7 @@
                     },
                     couples: {
                         instagram: "👫 ČAS SPOLU\n\nZapomeňte na svět.\nJen vy dva.\nSauna 💛 Vířivka 💛 Ticho\n\nVytvořte si vzpomínky.\n\n#couples #medovyklid #together #love",
-                        facebook: "Nejlepší dárek pro váš vztah? Společný čas v Medovy Klid. Sauna, vířivka a 30.24m² jen pro vás dva.",
+                        facebook: "Nejlepší dárek pro váš vztah? Společný čas v Medovy Klid. Sauna, vířivka a 30,24 m² jen pro vás dva.",
                         web: "Wellness pro páry v Medovy Klid = společná sauna, vířivka pod hvězdami a romantická večeře na terase. Posilte váš vztah v naprostém soukromí.",
                         email: "Čas jen pro vás dva 👫\n\nVytvořte si společné vzpomínky..."
                     },
@@ -984,10 +987,10 @@
                 },
                 en: {
                     apitherapy: "🐝 DISCOVER THE HEALING POWER OF BEES\n\nSleep above bee hives like royalty. Air full of propolis, pollen and honey gives you energy no wellness can.\n\n📍 Medovy Klid - where nature meets modern\n\n#apitherapy #medovyklid #wellness",
-                    wellness: "🌿 YOUR UNIQUE WELLNESS RETREAT\n\n3.6 × 8.4 meters (~30.24m²) of pure paradise.\nSauna 🔥 Hot tub 💦 Forest silence 🌲\n\nEverything you need for a total reset.\n\n#wellness #medovyklid #nature",
+                    wellness: "🌿 YOUR UNIQUE WELLNESS RETREAT\n\n3.6 × 8.4 m (~30.24 m²) of pure paradise.\nSauna 🔥 Hot tub 💦 Forest silence 🌲\n\nEverything you need for a total reset.\n\n#wellness #medovyklid #nature",
                     romantic: "💕 ROMANCE YOU'LL NEVER FORGET\n\nHot tub under the stars 🍷\nWine on the terrace ✨\nForest silence around you 🌲\n\nJust the two of you.\n\n📍 medovyklid.cz\n#romantic #medovyklid #couples",
                     detox: "📵 DISCONNECT. RECONNECT WITH YOURSELF\n\nNo WiFi 📵\nNo notifications 📵\nJust you, nature and silence.\n\nThe silence you crave.\n\n#detox #digitaldetox #medovyklid",
-                    ecofriendly: "🌱 ECO-FRIENDLY LUXURY\n\nOff-grid cabin ~30.24m² in the forest heart.\nSolar power ☀️\nClean water 💧\nMinimal footprint 🌿\n\nLuxury that doesn't harm the planet.\n\n#ecofriendly #sustainableluxury",
+                    ecofriendly: "🌱 ECO-FRIENDLY LUXURY\n\nOff-grid cabin ~30.24 m² in the heart of the forest.\nSolar power ☀️\nClean water 💧\nMinimal footprint 🌿\n\nLuxury that doesn't harm the planet.\n\n#ecofriendly #sustainableluxury",
                     forest: "🌲 IN THE HEART OF THE FOREST\n\nDeep in the Šumava forests.\nFresh air 🌬️\nNature sounds 🎵\nAbsolute silence 🤫\n\nBreathe in.\n\n#forest #medovyklid #nature",
                     sleep: "😴 SLEEP YOU'VE NEVER HAD\n\nKing-size bed with stargazing\nAir full of propolis\nAbsolute silence\n\nYou'll sleep like never before.\n\n#sleep #wellness #medovyklid",
                     couples: "👫 TIME TOGETHER\n\nForget the world.\nJust the two of you.\nSauna 💛 Hot tub 💛 Silence\n\nCreate memories.\n\n#couples #medovyklid #together",
@@ -997,10 +1000,10 @@
                 },
                 de: {
                     apitherapy: "🐝 ENTDECKEN SIE DIE HEILENDE KRAFT DER BIENEN\n\nSchlafen Sie über Bienenstöcken wie Könige. Luft voll von Propolis, Pollen und Honig gibt Ihnen Energie.\n\n📍 Medovy Klid - wo Natur auf Moderne trifft",
-                    wellness: "🌿 IHR EINZIGARTIGER WELLNESS-RÜCKZUGSORT\n\n3.6 × 8.4 Meter (~30.24m²) reinstes Paradies.\nSauna 🔥 Whirlpool 💦 Waldstille 🌲\n\nAlles was Sie für einen Reset brauchen.\n\n#wellness #medovyklid",
+                    wellness: "🌿 IHR EINZIGARTIGER WELLNESS-RÜCKZUGSORT\n\n3,6 × 8,4 m (~30,24 m²) reinstes Paradies.\nSauna 🔥 Whirlpool 💦 Waldstille 🌲\n\nAlles was Sie für einen Reset brauchen.\n\n#wellness #medovyklid",
                     romantic: "💕 ROMANTIK, AN DIE SIE SICH IMMER ERINNERN WERDEN\n\nWhirlpool unter Sternen 🍷\nWein auf der Terrasse ✨\nWaldstille um Sie herum 🌲\n\nNur Sie beide.\n\n#romantic #medovyklid #couples",
                     detox: "📵 TRENNEN SIE SICH. VERBINDEN SIE SICH MIT SICH SELBST\n\nKein WiFi 📵\nKeine Benachrichtigungen 📵\nNur Sie, Natur und Stille.\n\nDie Stille, nach der Sie sich sehnen.\n\n#detox #digitaldetox",
-                    ecofriendly: "🌱 ÖKOLOGISCHER LUXUS\n\nOff-Grid Kabine ~30.24m² im Herzen des Waldes.\nSonnenenergie ☀️\nSauberes Wasser 💧\nMinimaler Fußabdruck 🌿\n\nLuxus, der dem Planeten nicht schadet.\n\n#ecofriendly #sustainableluxury",
+                    ecofriendly: "🌱 ÖKOLOGISCHER LUXUS\n\nOff-Grid Kabine ~30.24 m² im Herzen des Waldes.\nSonnenenergie ☀️\nSauberes Wasser 💧\nMinimaler Fußabdruck 🌿\n\nLuxus, der dem Planeten nicht schadet.\n\n#ecofriendly #sustainableluxury",
                     forest: "🌲 IM HERZEN DES WALDES\n\nMitten im Böhmerwald.\nFrische Luft 🌬️\nNaturgeräusche 🎵\nAbsolute Stille 🤫\n\nAtmen Sie ein.\n\n#forest #medovyklid #nature",
                     sleep: "😴 SCHLAF, DEN SIE NOCH NIE HATTEN\n\nKingsize-Bett mit Sternenblick\nLuft voll von Propolis\nAbsolute Stille\n\nSie werden schlafen wie nie zuvor.\n\n#sleep #wellness #medovyklid",
                     couples: "👫 GEMEINSAME ZEIT\n\nVergessen Sie die Welt.\nNur Sie beide.\nSauna 💛 Whirlpool 💛 Stille\n\nErinnerungen schaffen.\n\n#couples #medovyklid #together",
@@ -1091,7 +1094,7 @@
 
         // Documents
         function showProjectIntent() {
-            alert('PROJEKTOVÝ ZÁMĚR\n\nMEDOVÝ KLID® - Ekologický wellness domek s apiterapií\n\nProjekt představuje koncept malého ekologického wellness domku v přírodním prostředí pro odpočinek a regeneraci. Malokapacitní objekt pro 2 osoby, princip tichého turismu.\n\nRozměr: 3,6 × 8,4m (~30.24m²)\nCena: 1 000 000 Kč');
+            alert('PROJEKTOVÝ ZÁMĚR\n\nMEDOVÝ KLID® - Ekologický wellness domek s apiterapií\n\nProjekt představuje koncept malého ekologického wellness domku v přírodním prostředí pro odpočinek a regeneraci. Malokapacitní objekt pro 2 osoby, princip tichého turismu.\n\nRozměr: 3,6 × 8,4m (~30,24 m²)\nCena: 1 000 000 Kč');
         }
 
         function showTechSpecs() {
@@ -1099,7 +1102,7 @@
         }
 
         function showBusinessPlan() {
-            alert('BUSINESS PLAN\n\nInvestice: 1 000 000 Kč\nOčekávané tržby: 780 000 Kč/rok\nNáklady: 145 000 Kč/rok\nČistý zisk: 409 000 Kč/rok\nROI: 40,9%\nDoba návratnosti: cca 2,4 roku');
+            alert('BUSINESS PLAN\n\nInvestice: 1 000 000 Kč\nOčekávané tržby: 1 152 300 Kč/rok\nNáklady: 145 000 Kč/rok\nCash flow po splátce (před daní): 781 700 Kč/rok\nROI: 78,2%\nDoba návratnosti: cca 1,4 roku');
         }
 
         function showBrandSystem() {
@@ -1131,18 +1134,18 @@ PROJEKTOVÝ ZÁMĚR
 - Princip tichého turismu
 
 TECHNICKÉ SPECIFIKACE
-- Rozměr: 3,6 × 8,4m (~30.24m²)
+- Rozměr: 3,6 × 8,4 m (~30,24 m²)
 - Konstrukce: Dřevo + slaměné balíky + hliněné omítky
 - Energie: Solár 2kWp + baterie 5kWh + kamna
 - Voda: 1000l podzemní + filtrace + UV
 - Cena: 1 000 000 Kč
 
-BISNUES MODEL
+BYZNYS MODEL
 - Investice: 1 000 000 Kč
-- Roční tržby: 780 000 Kč
+- Roční tržby: 1 152 300 Kč
 - Roční náklady: 145 000 Kč
-- Čistý zisk: 409 000 Kč/rok
-- ROI: 40,9%
+- Cash flow po splátce (před daní): 781 700 Kč/rok
+- ROI: 78,2%
             `;
             const blob = new Blob([content], { type: 'text/plain' });
             const url = URL.createObjectURL(blob);

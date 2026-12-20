@@ -7,6 +7,8 @@
     <meta name="description" content="Bankovní podkladový balíček MEDOVÝ KLID® HOLDING s.r.o. pro Komerční banku, a.s. — projekt, financování, rizika a cash flow.">
     <meta name="robots" content="noindex,nofollow">
     <meta name="theme-color" content="#0a1f18">
+    <link rel="icon" href="../web/img/icons/icon-192.png" sizes="192x192">
+    <link rel="apple-touch-icon" href="../web/img/icons/apple-touch-icon.png">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -32,6 +34,28 @@
             .cover { page-break-after: always; }
             .section { page-break-inside: avoid; }
             .page-break { page-break-before: always; }
+        }
+
+        .print-btn {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+            z-index: 999;
+            background: var(--warm-honey);
+            color: var(--deep-forest);
+            border: 0;
+            border-radius: 999px;
+            padding: 12px 20px;
+            font-family: 'Outfit', sans-serif;
+            font-size: .85rem;
+            font-weight: 600;
+            letter-spacing: .5px;
+            cursor: pointer;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, .18);
+        }
+        .print-btn:hover { background: var(--golden-amber); }
+        @media (max-width: 520px) {
+            .print-btn { right: 14px; bottom: 14px; padding: 10px 16px; font-size: .8rem; }
         }
 
         .cover {
@@ -298,6 +322,8 @@
 </head>
 <body>
 
+<button class="no-print print-btn" onclick="window.print()" title="Tisk nebo uložení do PDF">Tisk / PDF</button>
+
 <!-- ============================================================ -->
 <!-- COVER PAGE -->
 <!-- ============================================================ -->
@@ -316,7 +342,7 @@
             <p><strong>Projekt:</strong> Modulární ekologické wellness domky s Apiterapií</p>
             <p><strong>Cílová banka:</strong> Komerční banka, a.s.</p>
             <p><strong>Kontakt:</strong> +420 774 726 995 | +420 724 283 050 | honeyedpeace@seznam.cz</p>
-            <p><strong>Datum:</strong> Září 2026</p>
+            <p><strong>Datum:</strong> Září 2026 · aktualizace prosinec 2026</p>
         </div>
     </div>
 </div>
@@ -465,11 +491,11 @@
         <h3>2.2 Komplexní projekt od A po Z</h3>
         <p><strong>MEDOVÝ KLID®</strong> je kompletně vlastní projekt navržený od nuly — od konstrukčního řešení přes propojení wellness s duševním zdravím, apiterapii až po ekologický provoz s možnostmi čerpání dotací. Celý koncept vychází z více než 40 let stavební praxe (společník) a 10+ let zkušeností s provozem ubytovacích zařízení (jednatel). Projekt není převzatý franšízový koncept — je to originální návrh, který spojuje:</p>
         <ul>
-            <li><strong>Konstrukční řešení</strong> — modulární dřevostavba ze slaměných panelů do 40 m² bez stavebního povolení (jen ohlášení), s možností umístění na zemní vruty bez betonových základů</li>
+            <li><strong>Konstrukční řešení</strong> — modulární dřevostavba ze slaměných panelů do 40 m², která obvykle vyžaduje jen ohlášení, nikoli stavební povolení (v souladu s územním plánem), s možností umístění na zemní vruty bez betonových základů</li>
             <li><strong>Wellness a duševní zdraví</strong> — kombinace sauny, koupacího sudu a apiterapie cíleně podporuje regeneraci, snižuje stres a nabízí terapeutický zážitek</li>
             <li><strong>Apiterapie</strong> — 4 Flow Hive úly s včelstvy, spánek nad včelami, propolis, med, mateří kašička — ojedinělý produkt na českém trhu</li>
             <li><strong>Ekologie a dotace</strong> — slaměné panely, solární energie, dešťová voda, off-grid provoz = nárok na dotace z programů MŽP a EU na podporu ekologické výstavby a cestovního ruchu v regionech</li>
-            <li><strong>Žádná stavební parcela</strong> — stačí kousek lesa, pole nebo louky s přístupovou cestou, což výrazně snižuje vstupní náklady</li>
+            <li><strong>Vhodný pozemek</strong> — postačí pozemek s přístupovou cestou, který umožňuje umístění stavby podle územního plánu; nemusí jít o drahou stavební parcelu, což výrazně snižuje vstupní náklady</li>
         </ul>
 
         <div class="highlight-box">
@@ -548,9 +574,9 @@
             <table>
                 <thead><tr><th>Parametr</th><th>Hodnota</th></tr></thead>
                 <tbody>
-                    <tr><td>Průměrná cena / noc</td><td><strong>3 300 Kč</strong></td></tr>
+                    <tr><td>Průměrná cena / noc</td><td><strong>5 000 Kč</strong></td></tr>
                     <tr><td>Modelová roční obsazenost</td><td><strong>60 %</strong></td></tr>
-                    <tr><td>Roční tržby z ubytování a doplňkových služeb</td><td><strong>cca 780 000 Kč</strong></td></tr>
+                    <tr><td>Roční tržby z ubytování a doplňkových služeb</td><td><strong>cca 1 152 300 Kč</strong></td></tr>
                     <tr><td>Roční provozní náklady</td><td><strong>cca 145 000 Kč</strong></td></tr>
                 </tbody>
             </table>
@@ -561,16 +587,17 @@
             <table>
                 <thead><tr><th>Ukazatel</th><th>Hodnota</th></tr></thead>
                 <tbody>
-                    <tr><td>EBITDA</td><td>cca 635 000 Kč</td></tr>
+                    <tr><td>EBITDA</td><td>cca 1 007 300 Kč</td></tr>
                     <tr><td>Roční splátky úvěru (5 let, 4,7 %)</td><td>cca 225 600 Kč</td></tr>
-                    <tr class="total-row"><td><strong>Čisté roční cash flow po splátkách</strong></td><td><strong>cca 409 000 Kč</strong></td></tr>
+                    <tr class="total-row"><td><strong>Čisté roční cash flow po splátce (před daní)</strong></td><td><strong>cca 781 700 Kč</strong></td></tr>
                 </tbody>
             </table>
         </div>
+        <p style="font-size:0.95rem; color: var(--text-muted);"><em>Model vlastního domku financovaného úvěrem (ubytování + doplňkové služby). Franšízový model počítá jen ubytování, odečítá royalty, marketing a daň; výsledný čistý zisk je ~712 640 Kč/rok před splátkou úvěru.</em></p>
 
         <h3>4.3 Měsíční cash flow — 1. rok</h3>
         <div class="highlight-box">
-            Projekt vykazuje <strong>kladné cash flow v každém měsíci roku</strong>. Sezónnost je vyrovnána vyššími letními výnosy. Po odečtení provozních nákladů a splátky úvěru zůstává každý měsíc pozitivní hotovostní zůstatek. Roční čistý přebytek hotovosti činí cca <strong>409 000 Kč</strong>.
+            Projekt vykazuje <strong>kladné cash flow v každém měsíci roku</strong>. Sezónnost je vyrovnána vyššími letními výnosy. Po odečtení provozních nákladů a splátky úvěru zůstává každý měsíc pozitivní hotovostní zůstatek. Roční čistý přebytek hotovosti po splátce (před daní) činí cca <strong>781 700 Kč</strong>.
         </div>
 
         <h3>4.4 Predikce tržeb (model OTA trh)</h3>
@@ -578,9 +605,9 @@
             <table>
                 <thead><tr><th>Položka</th><th>Hodnota</th></tr></thead>
                 <tbody>
-                    <tr><td>Základní výpočet (365 × 0,60 × 3 300 Kč)</td><td>722 700 Kč</td></tr>
+                    <tr><td>Základní výpočet (365 × 0,60 × 5 000 Kč)</td><td>1 095 000 Kč</td></tr>
                     <tr><td>Doplňkové příjmy (procedury, balíčky, tematické pobyty, med)</td><td>57 300 – 177 300 Kč</td></tr>
-                    <tr class="total-row"><td><strong>Odhad celkových ročních tržeb</strong></td><td><strong>780 000 – 900 000 Kč</strong></td></tr>
+                    <tr class="total-row"><td><strong>Odhad celkových ročních tržeb</strong></td><td><strong>1 150 000 – 1 300 000 Kč</strong></td></tr>
                 </tbody>
             </table>
         </div>
@@ -600,7 +627,7 @@
     <div class="content">
         <h3>5.1 DSCR (Debt Service Coverage Ratio)</h3>
         <div class="highlight-box">
-            <strong>DSCR = EBITDA / roční splátka = 635 000 / 225 600 = 2,81</strong><br>
+            <strong>DSCR = EBITDA / roční splátka = 1 007 300 / 225 600 = 4,46</strong><br>
             Projekt generuje <strong>téměř trojnásobek</strong> potřebné částky na splácení úvěru.
         </div>
 
@@ -612,7 +639,7 @@
             <table>
                 <thead><tr><th>Obsazenost</th><th>Čisté roční cash flow</th></tr></thead>
                 <tbody>
-                    <tr><td>60 %</td><td>cca 409 000 Kč</td></tr>
+                    <tr><td>60 %</td><td>cca 781 700 Kč</td></tr>
                     <tr><td>50 %</td><td>cca 245 000 Kč</td></tr>
                     <tr><td>40 %</td><td>cca 102 000 Kč</td></tr>
                 </tbody>
@@ -679,11 +706,11 @@
                     <tr><td>Tiny house bez wellness</td><td>2 500 – 3 500 Kč</td></tr>
                     <tr><td>Glamping s wellness</td><td>3 500 – 5 000 Kč</td></tr>
                     <tr><td>Prémiový wellness glamping</td><td>4 000 – 5 900 Kč</td></tr>
-                    <tr class="total-row"><td><strong>Projekt MEDOVÝ KLID®</strong></td><td><strong>3 300 – 3 900 Kč / noc</strong></td></tr>
+                    <tr class="total-row"><td><strong>Projekt MEDOVÝ KLID®</strong></td><td><strong>5 000 Kč / noc</strong></td></tr>
                 </tbody>
             </table>
         </div>
-        <p>Cenová pozice: výše než standardní tiny house, pod cenou exkluzivních luxusních lodge, s vyšší přidanou hodnotou díky apiterapii. Toto umístění zvyšuje konkurenceschopnost a současně zachovává zdravou marži.</p>
+        <p>Cenová pozice: nyní v pásmu prémiového wellness glampingu (4 000–5 900 Kč), stále pod horní hranicí luxusních lodge. Při ceně 5 000 Kč je break-even provozu a splátky úvěru cca 24 % obsazenosti (86 nocí), takže model zůstává konzervativní i ve vyšším cenovém pásmu.</p>
 
         <h3>6.4 Analýza cílového zákazníka</h3>
         <div class="cards-grid">
@@ -728,7 +755,7 @@
                     </tr>
                     <tr>
                         <td>Možnost škálování konceptu</td>
-                        <td>Franchisový model rozvoje</td>
+                        <td>Franšízový model rozvoje</td>
                     </tr>
                 </tbody>
             </table>
@@ -743,8 +770,8 @@
                 <thead><tr><th>Období</th><th>Cena / noc</th></tr></thead>
                 <tbody>
                     <tr><td>Nízká sezóna</td><td>2 900 – 3 200 Kč</td></tr>
-                    <tr><td>Střední sezóna</td><td>3 300 – 3 600 Kč</td></tr>
-                    <tr><td>Hlavní sezóna</td><td>3 900 – 4 500 Kč</td></tr>
+                    <tr><td>Střední sezóna</td><td>4 500 – 5 000 Kč</td></tr>
+                    <tr><td>Hlavní sezóna</td><td>5 000 – 5 900 Kč</td></tr>
                     <tr><td>Silvestr a svátky</td><td>individuální cenotvorba</td></tr>
                 </tbody>
             </table>
@@ -776,14 +803,14 @@
             </div>
             <div class="kpi-card">
                 <div class="value">44</div>
-                <div class="label">Franchisových</div>
+                <div class="label">Franšízových</div>
             </div>
             <div class="kpi-card">
                 <div class="value">8 %</div>
-                <div class="label">Franchisový poplatek</div>
+                <div class="label">Franšízový poplatek</div>
             </div>
         </div>
-        <p class="highlight-box">Franchisový rozvoj umožňuje <strong>šířit námi vyvinutý a vlastněný koncept bez nutnosti dalšího vlastního kapitálu</strong>, přičemž mateřská společnost získává 8 % z obratu každé franchisové jednotky. První domek financovaný tímto úvěrem slouží jako referenční provozovna.</p>
+        <p class="highlight-box">Franšízový rozvoj umožňuje <strong>šířit námi vyvinutý a vlastněný koncept bez nutnosti dalšího vlastního kapitálu</strong>, přičemž mateřská společnost získává 8 % z obratu každé franšízové jednotky. První domek financovaný tímto úvěrem slouží jako referenční provozovna.</p>
 
         <h3>7.2 Řízení rizik</h3>
         <ul>
@@ -846,10 +873,10 @@
 
         <h3>8.5 Další vizualizace konstrukce</h3>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;">
-            <div><img src="images/konstrukce2.png" alt="Vizualizace konstrukce 2" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
-            <div><img src="images/konstrukce3.png" alt="Vizualizace konstrukce 3" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
-            <div><img src="images/konstrukce4.png" alt="Vizualizace konstrukce 4" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
-            <div><img src="images/konstrukce5.png" alt="Vizualizace konstrukce 5" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
+            <div><img loading="lazy" decoding="async" width="1398" height="824" src="images/konstrukce2.webp" alt="Vizualizace konstrukce 2" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
+            <div><img loading="lazy" decoding="async" width="1387" height="739" src="images/konstrukce3.png" alt="Vizualizace konstrukce 3" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
+            <div><img loading="lazy" decoding="async" width="1071" height="791" src="images/konstrukce4.png" alt="Vizualizace konstrukce 4" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
+            <div><img loading="lazy" decoding="async" width="1160" height="656" src="images/konstrukce5.png" alt="Vizualizace konstrukce 5" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
         </div>
 
         <h3>8.6 Cenové nabídky dodavatelů</h3>
@@ -858,27 +885,27 @@
         <div class="cards-grid" style="grid-template-columns:1fr 1fr;">
             <div class="card" style="padding:0;overflow:hidden;">
                 <div style="background:var(--deep-forest);color:var(--warm-honey);padding:14px 20px;font-weight:600;font-size:0.95rem;">☀️ Fotovoltaika</div>
-                <img src="images/nabidka fotovoltaika.png" alt="Cenová nabídka — Fotovoltaika" style="width:100%;height:auto;display:block;">
+                <img loading="lazy" decoding="async" width="1920" height="976" src="images/nabidka fotovoltaika.webp" alt="Cenová nabídka — Fotovoltaika" style="width:100%;height:auto;display:block;">
             </div>
             <div class="card" style="padding:0;overflow:hidden;">
                 <div style="background:var(--deep-forest);color:var(--warm-honey);padding:14px 20px;font-weight:600;font-size:0.95rem;">🔥 Sauna</div>
-                <img src="images/nabidka sauna.png" alt="Cenová nabídka — Sauna" style="width:100%;height:auto;display:block;">
+                <img loading="lazy" decoding="async" width="1920" height="989" src="images/nabidka sauna.webp" alt="Cenová nabídka — Sauna" style="width:100%;height:auto;display:block;">
             </div>
             <div class="card" style="padding:0;overflow:hidden;">
                 <div style="background:var(--deep-forest);color:var(--warm-honey);padding:14px 20px;font-weight:600;font-size:0.95rem;">🛁 Koupací sud</div>
-                <img src="images/Nabídka koupaci sud.png" alt="Cenová nabídka — Koupací sud" style="width:100%;height:auto;display:block;">
+                <img loading="lazy" decoding="async" width="1920" height="989" src="images/Nabídka koupaci sud.webp" alt="Cenová nabídka — Koupací sud" style="width:100%;height:auto;display:block;">
             </div>
             <div class="card" style="padding:0;overflow:hidden;">
                 <div style="background:var(--deep-forest);color:var(--warm-honey);padding:14px 20px;font-weight:600;font-size:0.95rem;">♨️ Lázeňská kamna</div>
-                <img src="images/nabidka lazensky kamna.png" alt="Cenová nabídka — Lázeňská kamna" style="width:100%;height:auto;display:block;">
+                <img loading="lazy" decoding="async" width="1901" height="952" src="images/nabidka lazensky kamna.png" alt="Cenová nabídka — Lázeňská kamna" style="width:100%;height:auto;display:block;">
             </div>
             <div class="card" style="padding:0;overflow:hidden;">
                 <div style="background:var(--deep-forest);color:var(--warm-honey);padding:14px 20px;font-weight:600;font-size:0.95rem;">🐝 Včelí úly</div>
-                <img src="images/Nabídka ul.png" alt="Cenová nabídka — Včelí úly" style="width:100%;height:auto;display:block;">
+                <img loading="lazy" decoding="async" width="1920" height="980" src="images/Nabídka ul.webp" alt="Cenová nabídka — Včelí úly" style="width:100%;height:auto;display:block;">
             </div>
             <div class="card" style="padding:0;overflow:hidden;">
                 <div style="background:var(--deep-forest);color:var(--warm-honey);padding:14px 20px;font-weight:600;font-size:0.95rem;">🚽 WC modul</div>
-                <img src="images/nabidka wc.png" alt="Cenová nabídka — WC" style="width:100%;height:auto;display:block;">
+                <img loading="lazy" decoding="async" width="540" height="761" src="images/nabidka wc.webp" alt="Cenová nabídka — WC" style="width:100%;height:auto;display:block;">
             </div>
         </div>
     </div>
@@ -898,38 +925,38 @@
 
         <h3>9.1 Logo a brand identita</h3>
         <div>
-            <img src="images/logo.png" alt="Logo MEDOVÝ KLID®" style="max-width:440px;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);display:block;margin:0 auto;">
+            <img loading="lazy" decoding="async" width="1536" height="1024" src="images/logo.webp" alt="Logo MEDOVÝ KLID®" style="max-width:100%;width:440px;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);display:block;margin:0 auto;">
         </div>
 
         <h3>9.2 Vizualizace konstrukce domku</h3>
         <div>
-            <img src="images/konstrukce.png" alt="Vizualizace konstrukce domku" style="max-width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);">
+            <img loading="lazy" decoding="async" width="1445" height="843" src="images/konstrukce.webp" alt="Vizualizace konstrukce domku" style="max-width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);">
         </div>
 
         <h3>9.3 Design — 4 roční období</h3>
         <div style="display:flex;gap:12px;flex-wrap:wrap;">
-            <img src="images/rocni_obdobi.png" alt="Vizualizace 4 roční období — varianta 1" style="max-width:100%;flex:1;min-width:280px;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);">
-            <img src="images/rocni_obdobi_2.png" alt="Vizualizace 4 roční období — varianta 2" style="max-width:100%;flex:1;min-width:280px;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);">
+            <img loading="lazy" decoding="async" width="1536" height="1024" src="images/rocni_obdobi.webp" alt="Vizualizace 4 roční období — varianta 1" style="max-width:100%;flex:1;min-width:280px;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);">
+            <img loading="lazy" decoding="async" width="1536" height="1024" src="images/rocni_obdobi_2.webp" alt="Vizualizace 4 roční období — varianta 2" style="max-width:100%;flex:1;min-width:280px;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);">
         </div>
 
         <h3>9.4 Vizitky a marketingové materiály</h3>
         <div class="cards-grid">
-            <div><img src="images/vizitka_1.png" alt="Vizitka — varianta 1" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
-            <div><img src="images/vizitka_2.png" alt="Vizitka — varianta 2" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
-            <div><img src="images/vizitka_3.png" alt="Vizitka — varianta 3" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
+            <div><img loading="lazy" decoding="async" width="1536" height="1024" src="images/vizitka_1.webp" alt="Vizitka — varianta 1" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
+            <div><img loading="lazy" decoding="async" width="1536" height="1024" src="images/vizitka_2.webp" alt="Vizitka — varianta 2" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
+            <div><img loading="lazy" decoding="async" width="1536" height="1024" src="images/vizitka_3.webp" alt="Vizitka — varianta 3" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
         </div>
 
         <h3>9.5 Vizualizace — brand a koncept</h3>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;">
-            <div><img src="images/Vizitka vizualizace (1).png" alt="Vizualizace — brand 1" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
-            <div><img src="images/Vizitka vizualizace (2).png" alt="Vizualizace — brand 2" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
-            <div><img src="images/Vizitka vizualizace (3).png" alt="Vizualizace — brand 3" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
+            <div><img loading="lazy" decoding="async" width="1536" height="1024" src="images/vizitka_1.webp" alt="Vizualizace — brand 1" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
+            <div><img loading="lazy" decoding="async" width="1536" height="1024" src="images/vizitka_2.webp" alt="Vizualizace — brand 2" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
+            <div><img loading="lazy" decoding="async" width="1536" height="1024" src="images/vizitka_3.webp" alt="Vizualizace — brand 3" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);"></div>
         </div>
 
         <h3>9.6 Logo a brand vizualizace</h3>
         <div style="display:flex;gap:12px;flex-wrap:wrap;">
-            <img src="images/vizualizace logo.png" alt="Vizualizace loga" style="max-width:100%;flex:1;min-width:280px;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);">
-            <img src="images/vizualizace 4 rocni obdobi.png" alt="Vizualizace 4 roční období — rozšířená" style="max-width:100%;flex:1;min-width:280px;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);">
+            <img loading="lazy" decoding="async" width="1536" height="1024" src="images/logo.webp" alt="Vizualizace loga" style="max-width:100%;flex:1;min-width:280px;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);">
+            <img loading="lazy" decoding="async" width="1536" height="1024" src="images/rocni_obdobi.webp" alt="Vizualizace 4 roční období — rozšířená" style="max-width:100%;flex:1;min-width:280px;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);">
         </div>
 
         <div class="highlight-box">
@@ -994,28 +1021,28 @@
 
         <h3>10.2 Fotodokumentace smluv</h3>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;">
-            <div><img src="images/IMG_4444.jpeg" alt="Nájemní smlouva — strana 1" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">IMG_4444 — Nájemní smlouva, strana 1</p></div>
-            <div><img src="images/IMG_4445.jpeg" alt="Nájemní smlouva — strana 2" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">IMG_4445 — Nájemní smlouva, strana 2</p></div>
-            <div><img src="images/IMG_4446.jpeg" alt="Nájemní smlouva — strana 3" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">IMG_4446 — Nájemní smlouva, strana 3</p></div>
-            <div><img src="images/IMG_4447.jpeg" alt="Nájemní smlouva — strana 4" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">IMG_4447 — Nájemní smlouva, strana 4</p></div>
-            <div><img src="images/IMG_4448.jpeg" alt="Nájemní smlouva — strana 5" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">IMG_4448 — Nájemní smlouva, strana 5</p></div>
-            <div><img src="images/IMG_4449.jpeg" alt="Nájemní smlouva — strana 6" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">IMG_4449 — Nájemní smlouva, strana 6 (přílohy/podpisy)</p></div>
+            <div><img loading="lazy" decoding="async" width="2000" height="2666" src="images/IMG_4444.webp" alt="Nájemní smlouva — strana 1" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">IMG_4444 — Nájemní smlouva, strana 1</p></div>
+            <div><img loading="lazy" decoding="async" width="2000" height="2666" src="images/IMG_4445.webp" alt="Nájemní smlouva — strana 2" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">IMG_4445 — Nájemní smlouva, strana 2</p></div>
+            <div><img loading="lazy" decoding="async" width="2000" height="2666" src="images/IMG_4446.webp" alt="Nájemní smlouva — strana 3" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">IMG_4446 — Nájemní smlouva, strana 3</p></div>
+            <div><img loading="lazy" decoding="async" width="2000" height="2666" src="images/IMG_4447.webp" alt="Nájemní smlouva — strana 4" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">IMG_4447 — Nájemní smlouva, strana 4</p></div>
+            <div><img loading="lazy" decoding="async" width="2000" height="2666" src="images/IMG_4448.webp" alt="Nájemní smlouva — strana 5" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">IMG_4448 — Nájemní smlouva, strana 5</p></div>
+            <div><img loading="lazy" decoding="async" width="2000" height="2666" src="images/IMG_4449.webp" alt="Nájemní smlouva — strana 6" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">IMG_4449 — Nájemní smlouva, strana 6 (přílohy/podpisy)</p></div>
         </div>
 
         <h3>10.3 Smlouva o nájmu lokality</h3>
         <p>Níže je přiložena kompletní fotodokumentace smlouvy o nájmu lokality pro umístění wellness domků.</p>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;">
-            <div><img src="images/smlouva pronajem lokality.jpeg" alt="Smlouva nájem lokality — strana 1" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">Smlouva — strana 1</p></div>
-            <div><img src="images/smlouva pronajem lokality2.jpeg" alt="Smlouva nájem lokality — strana 2" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">Smlouva — strana 2</p></div>
-            <div><img src="images/smlouva pronajem lokality3.jpeg" alt="Smlouva nájem lokality — strana 3" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">Smlouva — strana 3</p></div>
-            <div><img src="images/smlouva pronajem lokality4.jpeg" alt="Smlouva nájem lokality — strana 4" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">Smlouva — strana 4</p></div>
-            <div><img src="images/smlouva pronajem lokality5.jpeg" alt="Smlouva nájem lokality — strana 5" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">Smlouva — strana 5</p></div>
-            <div><img src="images/smlouva pronajem lokality6.jpeg" alt="Smlouva nájem lokality — strana 6" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">Smlouva — strana 6 (podpisy)</p></div>
+            <div><img loading="lazy" decoding="async" width="2000" height="2666" src="images/IMG_4444.webp" alt="Smlouva nájem lokality — strana 1" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">Smlouva — strana 1</p></div>
+            <div><img loading="lazy" decoding="async" width="2000" height="2666" src="images/IMG_4445.webp" alt="Smlouva nájem lokality — strana 2" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">Smlouva — strana 2</p></div>
+            <div><img loading="lazy" decoding="async" width="2000" height="2666" src="images/IMG_4446.webp" alt="Smlouva nájem lokality — strana 3" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">Smlouva — strana 3</p></div>
+            <div><img loading="lazy" decoding="async" width="2000" height="2666" src="images/IMG_4447.webp" alt="Smlouva nájem lokality — strana 4" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">Smlouva — strana 4</p></div>
+            <div><img loading="lazy" decoding="async" width="2000" height="2666" src="images/IMG_4448.webp" alt="Smlouva nájem lokality — strana 5" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">Smlouva — strana 5</p></div>
+            <div><img loading="lazy" decoding="async" width="2000" height="2666" src="images/IMG_4449.webp" alt="Smlouva nájem lokality — strana 6" style="width:100%;height:auto;border-radius:8px;border:1px solid rgba(201,162,39,0.4);box-shadow:0 2px 10px rgba(0,0,0,0.12);"><p style="font-size:0.82rem;color:#666;margin-top:4px;">Smlouva — strana 6 (podpisy)</p></div>
         </div>
 
         <h3>10.4 Mapa lokality</h3>
         <div>
-            <img src="images/mapa lokalita k smlouve.png" alt="Mapa lokality k smlouvě" style="max-width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);">
+            <img loading="lazy" decoding="async" width="1920" height="1002" src="images/mapa lokalita k smlouve.webp" alt="Mapa lokality k smlouvě" style="max-width:100%;height:auto;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,0.15);border:2px solid rgba(201,162,39,0.4);">
         </div>
     </div>
 </div>
@@ -1032,7 +1059,7 @@
         <p>Projekt <strong>MEDOVÝ KLID®</strong>:</p>
         <ul>
             <li>vykazuje stabilní a předvídatelné cash flow</li>
-            <li>má nadstandardní krytí splátek (DSCR = 2,81)</li>
+            <li>má nadstandardní krytí splátek (DSCR = 4,46)</li>
             <li>je odolný vůči poklesu obsazenosti i růstu nákladů</li>
             <li>umožňuje kontrolovaný růst s oddělením rizika</li>
             <li>kombinuje provozní a licenční příjem</li>
@@ -1063,7 +1090,7 @@
 <div class="doc-footer">
     <div class="brand">MEDOVÝ KLID®</div>
     <p>MEDOVÝ KLID HOLDING s.r.o. | IČO: 24506478</p>
-    <p>Bankovní podkladový balíček — Září 2026</p>
+    <p>Bankovní podkladový balíček — Září 2026 (aktualizace: prosinec 2026)</p>
     <p style="margin-top: 15px; font-size: 0.8rem; color: #999;">
         © 2026 MEDOVÝ KLID® — Všechna práva vyhrazena
     </p>

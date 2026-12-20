@@ -1,0 +1,33 @@
+{
+  "_comment": "Šablona nastavení pro MEDOVÝ KLID web (MK_CONFIG v 07_Web/web/index.html). Zkopírujte hodnoty do MK_CONFIG nebo si je zde držte jako referenci. Necommitujte sem skutečná tajemství.",
+  "company": {
+    "name": "Medový klid holding s.r.o.",
+    "ico": "24506478",
+    "dic": "",
+    "vatPayer": false,
+    "address": "Radimovická 1773/15, Chodov, 149 00 Praha 4",
+    "file": "C 442402/MSPH"
+  },
+  "contact": {
+    "email": "honeyedpeace@seznam.cz",
+    "phone": "+420774726995",
+    "phone2": "+420724283050",
+    "whatsapp": "420724283050",
+    "bookingEmail": "honeyedpeace@seznam.cz"
+  },
+  "bank": {
+    "account": "123456789/0100",
+    "iban": "CZ6501000000001234567890",
+    "bankName": "Název banky",
+    "accountName": "Medový klid holding s.r.o."
+  },
+  "payments": {
+    "cardLink": "https://buy.stripe.com/...",
+    "currency": "CZK"
+  },
+  "notes": [
+    "bank.account ve formátu číslo/kód banky (použije se do QR platby).",
+    "payments.cardLink je volitelný odkaz na online platbu (Stripe/GoPay/Comgate).",
+    "bookings.json drží obsazenost (pole booked: [{from:'YYYY-MM-DD', to:'YYYY-MM-DD'}])."
+  ]
+}

@@ -43,7 +43,7 @@
   "image": "https://medovyklid.github.io/web/img/og-image.jpg",
   "email": "honeyedpeace@seznam.cz",
   "telephone": "+420724283050",
-  "priceRange": "3300 CZK",
+  "priceRange": "5000 CZK",
   "currenciesAccepted": "CZK",
   "address": {
     "@type": "PostalAddress",
@@ -123,7 +123,7 @@ html,body{overflow-x:clip}
 .logo{font-family:var(--serif);font-size:1.5rem;letter-spacing:4px;color:var(--honey-soft);text-decoration:none;font-weight:600}
 .logo small{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:5px;color:var(--sand);font-weight:300}
 .nav-links{display:flex;gap:2rem;list-style:none}
-.nav-links a{color:var(--ivory);text-decoration:none;font-size:.72rem;letter-spacing:2.5px;text-transform:uppercase;position:relative;padding:4px 0;transition:.3s}
+.nav-links a{color:var(--ivory);text-decoration:none;font-size:.72rem;letter-spacing:2.5px;text-transform:uppercase;position:relative;padding:6px 0;transition:.3s}
 .nav-links a::after{content:'';position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--honey-soft);transition:.3s}
 .nav-links a:hover,.nav-links a.active::after{color:var(--honey-soft)}
 .nav-links a:hover::after{width:100%}
@@ -133,7 +133,7 @@ html,body{overflow-x:clip}
 .lang button.active{background:var(--honey);color:var(--forest)}
 .nav-book{padding:.6rem 1.5rem;border:1px solid var(--honey);border-radius:99px;color:var(--honey-soft);text-decoration:none;font-size:.7rem;letter-spacing:2.5px;text-transform:uppercase;transition:.35s}
 .nav-book:hover{background:var(--honey);color:var(--forest)}
-.burger{display:none;background:none;border:0;color:var(--ivory);font-size:1.4rem;cursor:pointer}
+.burger{display:none;background:none;border:0;color:var(--ivory);font-size:1.4rem;cursor:pointer;padding:6px;margin:-6px}
 
 /* ---------- HERO ---------- */
 .hero{position:relative;height:100vh;min-height:620px;overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
@@ -309,7 +309,7 @@ img.lzy.loaded{opacity:1}
 .trip h3{font-family:var(--serif);font-weight:500;color:var(--text);font-size:1.3rem;letter-spacing:.5px;margin-bottom:.5rem}
 .trip .dist{font-family:var(--sans);font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--text-soft);margin-bottom:1rem}
 .trip p{font-size:.92rem;color:var(--text-soft)}
-.trip .go{display:inline-flex;align-items:center;gap:.4rem;margin-top:1.2rem;color:var(--honey);text-decoration:none;font-size:.74rem;letter-spacing:2px;text-transform:uppercase;font-weight:500;transition:.3s}
+.trip .go{display:inline-flex;align-items:center;gap:.4rem;margin-top:1.2rem;padding:4px 0;color:var(--honey);text-decoration:none;font-size:.74rem;letter-spacing:2px;text-transform:uppercase;font-weight:500;transition:.3s}
 .trip .go:hover{gap:.7rem;color:var(--honey-soft)}
 .trips-note{text-align:center;color:var(--text-soft);font-size:.8rem;margin-top:2.4rem}
 .hero .slide-imgs{position:absolute;inset:0}
@@ -429,6 +429,9 @@ img.lzy.loaded{opacity:1}
 @media(max-width:920px){
   .nav-links{position:fixed;top:0;right:0;bottom:0;width:min(320px,80vw);background:var(--forest);flex-direction:column;gap:1.6rem;padding:6rem 2.5rem;transform:translateX(105%);transition:.45s;box-shadow:-20px 0 60px rgba(0,0,0,.4)}
   .nav-links.open{transform:none}
+  .nav-links a{display:flex;align-items:center;min-height:44px;padding:8px 0}
+  .lang button{min-width:38px;min-height:34px;padding:6px 10px}
+  .cal .cal-head button{min-width:38px;min-height:38px;font-size:1.35rem}
   .burger{display:block}
   .nav-book{display:none}
   .phil-grid{grid-template-columns:1fr;gap:2.5rem}
@@ -448,6 +451,11 @@ img.lzy.loaded{opacity:1}
   .hero h1{letter-spacing:4px}
   .gal-grid{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
   .f-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .rv{opacity:1;transform:none}
 }
 </style>
 </head>
@@ -483,9 +491,9 @@ img.lzy.loaded{opacity:1}
 <main id="main">
 <header class="hero" id="hero">
   <div class="slide-imgs">
-    <img class="active lzy" src="img/dom1.jpg" data-src="img/dom1.jpg" alt="MEDOVÝ KLID cabin in forest">
-    <img class="lzy" data-src="img/dom2.jpg" alt="MEDOVÝ KLID cabin twilight">
-    <img class="lzy" data-src="img/web.jpg" alt="MEDOVÝ KLID cabin view">
+    <img decoding="async" width="1536" height="1024" class="active lzy" src="img/dom1.webp" data-src="img/dom1.webp" alt="MEDOVÝ KLID cabin in forest">
+    <img loading="lazy" decoding="async" width="1536" height="1024" class="lzy" data-src="img/dom2.webp" alt="MEDOVÝ KLID cabin twilight">
+    <img loading="lazy" decoding="async" width="1536" height="1024" class="lzy" data-src="img/web.webp" alt="MEDOVÝ KLID cabin view">
   </div>
   <div class="hero-slide-dots" id="heroDots"><button class="active" aria-label="Snímek 1" onclick="goH(0)"></button><button aria-label="Snímek 2" onclick="goH(1)"></button><button aria-label="Snímek 3" onclick="goH(2)"></button></div>
   <div class="hero-inner">
@@ -516,7 +524,7 @@ img.lzy.loaded{opacity:1}
   <div class="wrap">
     <div class="phil-grid">
       <div class="phil-visual rv">
-        <img src="img/web.jpg" alt="MEDOVÝ KLID cabin in the forest">
+        <img loading="lazy" decoding="async" width="1536" height="1024" src="img/web.webp" alt="MEDOVÝ KLID cabin in the forest">
         <div class="frame"></div>
       </div>
       <div class="rv">
@@ -543,8 +551,8 @@ img.lzy.loaded{opacity:1}
     </div>
     <div class="cabin-grid">
       <div class="cabin-img rv">
-        <img src="img/loznice.jpg" alt="Bedroom with view">
-        <img class="g2" src="img/api.jpg" alt="Apitherapy room">
+        <img loading="lazy" decoding="async" width="1536" height="1024" src="img/loznice.webp" alt="Bedroom with view">
+        <img loading="lazy" decoding="async" width="1024" height="1536" class="g2" src="img/api.webp" alt="Apitherapy room">
       </div>
       <div class="rv">
         <ul class="spec">
@@ -572,19 +580,19 @@ img.lzy.loaded{opacity:1}
   </div>
   <div class="wrap">
     <div class="well-grid">
-      <div class="w-card rv"><img src="img/api.jpg" alt="Apitherapy"><div class="w-cap"><h3 data-i18n="w1t">Spánek nad úly</h3><p data-i18n="w1d">Apiterapeutická místnost se 4 úly — vdechujte vzduch obohacený propolisem a éterickými oleji.</p></div></div>
-      <div class="w-card rv"><img src="img/kupel.jpg" alt="Hot tub"><div class="w-cap"><h3 data-i18n="w2t">Koupací sud</h3><p data-i18n="w2d">Dřevěný sud vytápěný ohněm pod hvězdami. Nejromantičtější lázeň na zemi.</p></div></div>
-      <div class="w-card rv"><img src="img/kupel.jpg" alt="Sauna"><div class="w-cap"><h3 data-i18n="w3t">Dřevěná sauna</h3><p data-i18n="w3d">Soukromý saunový rituál s výhledem do lesa a střídáním tepla a chladu.</p></div></div>
-      <div class="w-card rv"><img src="img/loznice_rb.jpg" alt="Romantic bedroom"><div class="w-cap"><h3 data-i18n="w4t">Lesní terapie</h3><p data-i18n="w4d">Shinrin-yoku — koupel v lese. Prokázané účinky na stres a kortizol.</p></div></div>
-      <div class="w-card rv"><img src="img/dom3.jpg" alt="Cabin"><div class="w-cap"><h3 data-i18n="w5t">Digitální detox</h3><p data-i18n="w5d">Žádné notifikace, slabý signál, žádné ticho narušené. Jen vy dva a příroda.</p></div></div>
-      <div class="w-card rv"><img src="img/romantika.jpg" alt="Romantic wellness"><div class="w-cap"><h3 data-i18n="w6t">Romantika & intimita</h3><p data-i18n="w6d">Soukromí, svíčky, hvězdná obloha a teplo krbu. Ideální pro posílení vztahu.</p></div></div>
+      <div class="w-card rv"><img loading="lazy" decoding="async" width="1024" height="1536" src="img/api.webp" alt="Apitherapy"><div class="w-cap"><h3 data-i18n="w1t">Spánek nad úly</h3><p data-i18n="w1d">Apiterapeutická místnost se 4 úly — vdechujte vzduch obohacený propolisem a éterickými oleji.</p></div></div>
+      <div class="w-card rv"><img loading="lazy" decoding="async" width="1536" height="1024" src="img/kupel.webp" alt="Hot tub"><div class="w-cap"><h3 data-i18n="w2t">Koupací sud</h3><p data-i18n="w2d">Dřevěný sud vytápěný ohněm pod hvězdami. Nejromantičtější lázeň na zemi.</p></div></div>
+      <div class="w-card rv"><img loading="lazy" decoding="async" width="1200" height="800" src="img/sauna.webp" alt="Sauna a koupací sud"><div class="w-cap"><h3 data-i18n="w3t">Dřevěná sauna</h3><p data-i18n="w3d">Soukromý saunový rituál s výhledem do lesa a střídáním tepla a chladu.</p></div></div>
+      <div class="w-card rv"><img loading="lazy" decoding="async" width="1536" height="1024" src="img/loznice_rb.webp" alt="Romantic bedroom"><div class="w-cap"><h3 data-i18n="w4t">Lesní terapie</h3><p data-i18n="w4d">Shinrin-yoku — koupel v lese. Prokázané účinky na stres a kortizol.</p></div></div>
+      <div class="w-card rv"><img loading="lazy" decoding="async" width="1536" height="1024" src="img/dom3.webp" alt="Cabin"><div class="w-cap"><h3 data-i18n="w5t">Digitální detox</h3><p data-i18n="w5d">Žádné notifikace, slabý signál, žádné ticho narušené. Jen vy dva a příroda.</p></div></div>
+      <div class="w-card rv"><img loading="lazy" decoding="async" width="1024" height="1536" src="img/romantika.webp" alt="Romantic wellness"><div class="w-cap"><h3 data-i18n="w6t">Romantika & intimita</h3><p data-i18n="w6d">Soukromí, svíčky, hvězdná obloha a teplo krbu. Ideální pro posílení vztahu.</p></div></div>
     </div>
   </div>
 </section>
 
 <!-- SEASONS -->
 <section class="seasons">
-  <img src="img/seasons.jpg" alt="Kabina v průběhu roku">
+  <img loading="lazy" decoding="async" width="1536" height="1024" src="img/seasons.webp" alt="Kabina v průběhu roku">
   <div class="in">
     <div class="eyebrow" data-i18n="seaEyebrow">Celý rok</div>
     <h2 data-i18n="seaT">Kabina, která žije čtyři roční období</h2>
@@ -607,20 +615,20 @@ img.lzy.loaded{opacity:1}
   </div>
   <div class="wrap">
     <div class="gal-grid">
-      <div class="g tall rv" data-cat="ext"><img src="img/dom1.jpg" alt="Cabin exterior"></div>
-      <div class="g rv" data-cat="int"><img src="img/loznice.jpg" alt="Bedroom"></div>
-      <div class="g rv" data-cat="well"><img src="img/api.jpg" alt="Apitherapy room"></div>
-      <div class="g rv" data-cat="int"><img src="img/koupelna1.jpg" alt="Bathroom"></div>
-      <div class="g rv" data-cat="ext"><img src="img/dom2.jpg" alt="Cabin"></div>
-      <div class="g wide rv" data-cat="well"><img src="img/romantika.jpg" alt="Romantic corner"></div>
-      <div class="g rv" data-cat="int"><img src="img/koupelna2.jpg" alt="Bathroom"></div>
-      <div class="g rv" data-cat="ext"><img src="img/dom3.jpg" alt="Cabin evening"></div>
-      <div class="g rv" data-cat="well"><img src="img/kupel.jpg" alt="Hot tub"></div>
-      <div class="g tall rv" data-cat="ext"><img src="img/web.jpg" alt="Cabin in forest"></div>
-      <div class="g rv" data-cat="int"><img src="img/koupelna3.jpg" alt="Bathroom detail"></div>
-      <div class="g rv" data-cat="nat"><img src="img/foto1.jpg" alt="Forest"></div>
-      <div class="g rv" data-cat="nat"><img src="img/foto2.jpg" alt="Forest detail"></div>
-      <div class="g rv" data-cat="int"><img src="img/loznice_rb.jpg" alt="Bedroom with candles"></div>
+      <div class="g tall rv" data-cat="ext"><img loading="lazy" decoding="async" width="1536" height="1024" src="img/dom1.webp" alt="Cabin exterior"></div>
+      <div class="g rv" data-cat="int"><img loading="lazy" decoding="async" width="1536" height="1024" src="img/loznice.webp" alt="Bedroom"></div>
+      <div class="g rv" data-cat="well"><img loading="lazy" decoding="async" width="1024" height="1536" src="img/api.webp" alt="Apitherapy room"></div>
+      <div class="g rv" data-cat="int"><img loading="lazy" decoding="async" width="1024" height="1536" src="img/koupelna1.webp" alt="Bathroom"></div>
+      <div class="g rv" data-cat="ext"><img loading="lazy" decoding="async" width="1536" height="1024" src="img/dom2.webp" alt="Cabin"></div>
+      <div class="g wide rv" data-cat="well"><img loading="lazy" decoding="async" width="1024" height="1536" src="img/romantika.webp" alt="Romantic corner"></div>
+      <div class="g rv" data-cat="int"><img loading="lazy" decoding="async" width="1024" height="1536" src="img/koupelna2.webp" alt="Bathroom"></div>
+      <div class="g rv" data-cat="ext"><img loading="lazy" decoding="async" width="1536" height="1024" src="img/dom3.webp" alt="Cabin evening"></div>
+      <div class="g rv" data-cat="well"><img loading="lazy" decoding="async" width="1536" height="1024" src="img/kupel.webp" alt="Hot tub"></div>
+      <div class="g tall rv" data-cat="ext"><img loading="lazy" decoding="async" width="1536" height="1024" src="img/web.webp" alt="Cabin in forest"></div>
+      <div class="g rv" data-cat="int"><img loading="lazy" decoding="async" width="1024" height="1536" src="img/koupelna3.webp" alt="Bathroom detail"></div>
+      <div class="g rv" data-cat="nat"><img loading="lazy" decoding="async" width="1400" height="933" src="img/foto1.webp" alt="Forest"></div>
+      <div class="g rv" data-cat="nat"><img loading="lazy" decoding="async" width="1400" height="933" src="img/foto2.webp" alt="Forest detail"></div>
+      <div class="g rv" data-cat="int"><img loading="lazy" decoding="async" width="1536" height="1024" src="img/loznice_rb.webp" alt="Bedroom with candles"></div>
     </div>
   </div>
 </section>
@@ -830,9 +838,9 @@ img.lzy.loaded{opacity:1}
             <p class="vs" data-i18n="payVs">VS: Vaše rezervace · přidejte poznámku s jménem a termínem</p>
           </div>
           <p class="pay-info" data-i18n="payInfo">Kartou, Google Pay či Apple Pay zaplatíte okamžitě a zabezpečeně. U bankovního převodu potvrdíme rezervaci po přijetí platby.</p>
-          <div class="pay-status" id="payStatus"></div>
+          <div class="pay-status" id="payStatus" role="status" aria-live="polite"></div>
         </div>
-        <p class="r-note" data-i18n="fNote">Základní cena ubytování 3 300 CZK / noc. Rezervaci odešlete přes WhatsApp nebo e-mail — odpovíme zpravidla do 12 hodin.</p>
+        <p class="r-note" data-i18n="fNote">Základní cena ubytování 5 000 CZK / noc. Rezervaci odešlete přes WhatsApp nebo e-mail — odpovíme zpravidla do 12 hodin.</p>
       </div>
       <div class="r-side">
         <div class="loc rv"><div class="pin">🌲</div><div><b data-i18n="l1t">Ústecký kraj — Snědovice</b><span data-i18n="l1d">Tiché lesy mezi řekou Labem a skalnatým Kokořínskem</span></div></div>
@@ -911,8 +919,8 @@ function shareCopy(e){e.preventDefault();navigator.clipboard&&navigator.clipboar
 <!-- NEWSLETTER -->
 <section class="newsletter" id="newsletter">
   <div class="eyebrow-dark" data-i18n="nlEyebrow">Odběr novinek</div>
-  <h2 class="title" data-i18n="nlTitle">Nenechte si ujít nové lokalitay</h2>
-  <p class="lead" style="margin:1rem auto 0;max-width:520px" data-i18n="nlD">Přihlaste se k odběru. Přihlásíme vás mezi první, kdo se dozví o otevírání nových kabin a sezónních akcích.</p>
+  <h2 class="title" data-i18n="nlTitle">Nenechte si ujít nové lokality</h2>
+  <p class="lead" style="margin:1rem auto 0;max-width:520px" data-i18n="nlD">Přihlaste se k odběru. Přihlásíme vás mezi prvními, kdo se dozví o otevírání nových kabin a sezónních akcích.</p>
   <form class="form" onsubmit="subscribe(event)" novalidate>
     <input type="email" id="nlEmail" name="email" placeholder="vas@email.cz" aria-label="Váš e-mail" autocomplete="email" required>
     <button class="btn btn-gold" type="submit" data-i18n="nlBtn">Odebírat</button>
@@ -974,8 +982,7 @@ function shareCopy(e){e.preventDefault();navigator.clipboard&&navigator.clipboar
    Sem doplňte platební odkaz a bankovní účet, až je budete mít.
    Po vyplnění se QR platba a platební tlačítko aktivují samy.
    ============================================================ */
-var MK_CONFIG = {
-  company: {
+var MK_CONFIG = {  company: {
     name: "Medový klid holding s.r.o.",
     ico: "24506478",
     dic: "",
@@ -1032,8 +1039,8 @@ var EN = {
   statGuests:"guests",
   statHives:"beehives",
   cabinEyebrow:"The cabin",
-  cabinTitle:"A 30,24 m² house<br>whose heart hums",
-  cab1:"3.6 × 8.4 m · 30,24 m² module",
+  cabinTitle:"A 30.24 m² house<br>whose heart hums",
+  cab1:"3.6 × 8.4 m · 30.24 m² module",
   cab2:"straw walls 24 cm · timber · clay plaster",
   cab3:"2×2 m bed · skylight above the bed",
   cab4:"solar 2 kWp · battery 5 kWh · wood stove",
@@ -1083,7 +1090,7 @@ var EN = {
   cb3:"✨ All inclusive — 5,500 CZK",
   fTotal:"Total",
   fSend:"Send booking",
-  fNote:"Base rate 3,300 CZK / night. The booking is sent via WhatsApp or e-mail — we usually reply within 12 hours.",
+  fNote:"Base rate 5,000 CZK / night. The booking is sent via WhatsApp or e-mail — we usually reply within 12 hours.",
   l1t:"Ústecký kraj",
   l1d:"Mountain forests on the border of Bohemia and Germany",
   gAll:"All",
@@ -1156,9 +1163,7 @@ var EN = {
   payCardSub:"Visa · Mastercard · Google Pay · Apple Pay",
   payQrTitle:"QR / bank transfer",
   payTransSub:"bank transfer",
-  payQr:"QR code here<br>(added later)",
   payAccPre:"Account number:",
-  payAccNum:"— to be added later —",
   payVs:"VS: your booking · add your name and dates as note",
   payInfo:"Pay instantly and securely by card, Google Pay or Apple Pay. For bank transfer we confirm the booking once the payment arrives.",
   fName:"Full name",
@@ -1166,12 +1171,6 @@ var EN = {
   fPhone:"Phone (optional)",
   fConsent:"I agree to the processing of personal data for the purpose of handling my booking.",
   fSendMail:"Send by e-mail",
-  fErrName:"Please enter your full name.",
-  fErrEmail:"Please enter a valid e-mail address.",
-  fErrDate:"Please choose arrival and departure dates.",
-  fErrConsent:"Please agree to the processing of personal data.",
-  fOkWa:"Booking prepared — continue in WhatsApp.",
-  fOkMail:"Booking prepared — send it from your e-mail app.",
   nlConsent:"By submitting you agree to the processing of your e-mail for the purpose of receiving news. You can unsubscribe at any time.",
   mapConsentText:"The map is loaded from Google Maps. By loading it you agree to Google's terms and third-party cookie processing.",
   mapConsentBtn:"Show map",
@@ -1180,9 +1179,6 @@ var EN = {
   fPrivacy:"Privacy policy",
   fCookies:"Cookies",
   fClaims:"Complaints",
-  payQrEmpty:"QR code will appear once the account number is filled in",
-  payCardSoon:"Online card payment will be available soon. Send the booking and we will contact you with payment details.",
-  payQrNote:"Scan the QR code in your banking app — the amount and booking note are pre-filled.",
   payInfoTransfer:"Payment is made by bank transfer to the account shown below. Scan the QR code in your banking app — amount and note are pre-filled. We confirm the booking once the payment arrives.",
   packages:"Packages",
   faq:"FAQ",
@@ -1244,7 +1240,7 @@ function czAccountToIban(acc){
 }
 
 /* ---------- PRICE CALC ---------- */
-var PRICE=3300;
+var PRICE=5000;
 function currentAmount(){
   var n=parseInt(document.getElementById('nights').value,10)||1;
   var total=PRICE*n;
@@ -1523,18 +1519,18 @@ function renderCals(){
   var mo=['Leden','Únor','Březen','Duben','Květen','Červen','Červenec','Srpen','Září','Říjen','Listopad','Prosinec'];
   var moEN=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var isEn=localStorage.getItem('mk-lang')==='en';
-  var m2, y2;
+  var depM, depY;
   if(arrDate){
-    m2=arrDate.getMonth(); y2=arrDate.getFullYear();
-    if(calY*12+calM > y2*12+m2){ m2=calM; y2=calY; }
+    depM=arrDate.getMonth(); depY=arrDate.getFullYear();
+    if(calY*12+calM > depY*12+depM){ depM=calM; depY=calY; }
   } else {
-    m2=(calM+1>11)?0:calM+1;
-    y2=(calM+1>11)?calY+1:calY;
+    depM=(calM+1>11)?0:calM+1;
+    depY=(calM+1>11)?calY+1:calY;
   }
   document.getElementById('calArrTitle').textContent=(isEn?moEN[calM]:mo[calM])+' '+calY;
-  document.getElementById('calDepTitle').textContent=(isEn?moEN[m2]:mo[m2])+' '+y2;
+  document.getElementById('calDepTitle').textContent=(isEn?moEN[depM]:mo[depM])+' '+depY;
   renderCal('calArrGrid',calY,calM,true);
-  renderCal('calDepGrid',y2,m2,false);
+  renderCal('calDepGrid',depY,depM,false);
 }
 function renderCal(id,y,m,isArr){
   var g=document.getElementById(id);

@@ -39,3 +39,11 @@ footer{background:var(--forest);color:#c9c1ad;text-align:center;padding:2rem 1.5
 footer a{color:var(--honey-soft)}
 footer .links{margin-bottom:.6rem}
 @media(max-width:600px){table{font-size:.82rem}th,td{padding:.6rem .7rem}}
+@media(max-width:600px){
+  table.resp,table.resp tbody,table.resp tr,table.resp td{display:block;width:100%}
+  table.resp{background:none;border:0;margin:1rem 0 1.4rem}
+  table.resp thead{display:none}
+  table.resp tr{background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:.7rem;padding:.35rem 0}
+  table.resp td{border:0;padding:.35rem 1rem .45rem;font-size:.88rem}
+  table.resp td::before{content:attr(data-label);display:block;font-size:.66rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:1px}
+}
